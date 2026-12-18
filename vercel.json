@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://progressivemediumship.com/",
+      "statusCode": 301
+    }
+  ]
+}
